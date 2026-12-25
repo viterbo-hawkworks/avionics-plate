@@ -1,6 +1,8 @@
 # Design Intent
 
-**Source note:** Reconstructed from Jon Fortney (alumnus) on 2026-12-25. No design files have been reviewed yet; everything technical below is either stated intent or an open question.
+> **Update 2026-12-25:** The mechanical **Avionics Plate** from the Fusion 360 export has been recovered — see [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) and the CadQuery model in [`payload-standard/cad/`](https://github.com/viterbo-hawkworks/payload-standard/tree/main/cad). The notes below still describe the **KiCad carrier PCB**, which remains unrecovered. It is not yet clear whether the KiCad board was meant to sit on top of, replace, or integrate with the recovered mechanical plate; that is an open question.
+
+**Source note:** Reconstructed from Jon Fortney (alumnus) on 2026-12-25. No KiCad design files have been reviewed yet; everything technical below is either stated intent or an open question.
 
 ## What is known
 

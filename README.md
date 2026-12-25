@@ -13,10 +13,15 @@ A single custom PCB designed in **KiCad** that would act as **both**:
 
 The build reached some point before completion and was abandoned or left for a later cohort. How far it got is **TBC** until the project files are found and reviewed. See [`docs/design-intent.md`](docs/design-intent.md).
 
+> **Update 2026-12-25 — the mechanical Avionics Plate is recovered; the KiCad carrier files are still missing.**
+> Jon Fortney's Fusion 360 assembly *"Viterbo Payload Standard"* contains the mechanical **Avionics Plate** (and the payload Bottom Plate, sleeves and hardware). The original `.step` / `.f3z` / `.zip` are archived in [`payload-standard/source/fusion-export-2026-12-25/`](https://github.com/viterbo-hawkworks/payload-standard/tree/main/source/fusion-export-2026-12-25); the recovered dimensions are in [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) and the parametric CadQuery model is in [`payload-standard/cad/`](https://github.com/viterbo-hawkworks/payload-standard/tree/main/cad).
+> The **unfinished KiCad Pixhawk 6X carrier PCB** described below is a separate item and its design files have **not** been recovered yet.
+
 ## Current state
 
 - [x] Repository created to hold the project record (2026-12-25)
-- [ ] Original KiCad project located
+- [x] Mechanical Avionics Plate design recovered from Fusion 360 (documented in `avionics-plate-standard`; CAD in `payload-standard/cad/`)
+- [ ] KiCad carrier PCB project located
 - [ ] Files uploaded under `hardware/`
 - [ ] Project state assessed (what is complete, what is unfinished, KiCad version)
 - [ ] Schematic / ERC status recorded
