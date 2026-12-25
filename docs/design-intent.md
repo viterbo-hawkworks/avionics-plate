@@ -1,15 +1,15 @@
-# Design Intent
+# Design Intent — KiCad Carrier PCB
 
-> **Update 2026-12-25:** The mechanical **Avionics Plate** from the Fusion 360 export has been recovered — see [`avionics-plate-standard`](https://github.com/viterbo-hawkworks/avionics-plate-standard) and the CadQuery model in [`payload-standard/cad/`](https://github.com/viterbo-hawkworks/payload-standard/tree/main/cad). The notes below still describe the **KiCad carrier PCB**, which remains unrecovered. It is not yet clear whether the KiCad board was meant to sit on top of, replace, or integrate with the recovered mechanical plate; that is an open question.
+> **Note (2026-12-25):** The mechanical **Avionics Plate** and **Bottom Plate** from the same project are documented in [`avionics-standards`](https://github.com/viterbo-hawkworks/avionics-standards) (spec, original Fusion 360 files, CadQuery model). The notes below describe the **KiCad carrier PCB**, whose design files have not been uploaded yet. Whether the KiCad board was meant to sit on top of, replace, or integrate with the mechanical plate is an open question.
 
-**Source note:** Reconstructed from Jon Fortney (alumnus) on 2026-12-25. No KiCad design files have been reviewed yet; everything technical below is either stated intent or an open question.
+**Source note:** Based on input from Jon Fortney (creator) on 2026-12-25. No KiCad design files have been reviewed yet; everything technical below is either stated intent or an open question.
 
 ## What is known
 
 - The board was being designed in **KiCad**.
 - It was intended to act as **both the Pixhawk 6X carrier and the avionics plate** for the third-year HW-6XX aircraft (HW-610 / HW-620 / HW-630).
 - The work was started and **never finished**.
-- It belongs to the same third-year project that introduced the new `payload-standard` and `avionics-plate-standard` and moved the aircraft to the Pixhawk 6X.
+- It belongs to the same third-year project as the combined `avionics-standards` and the move of the aircraft to the Pixhawk 6X.
 
 ## What is not yet known
 
@@ -46,7 +46,7 @@ Everything below must be answered from the original files, the standard, the air
 
 ## Design questions to settle before continuing
 
-1. Does the recovered `avionics-plate-standard` define a fixed outline and mounting pattern this board must follow?
+1. Does the documented `avionics-standards` definition of the Avionics Plate fix an outline and mounting pattern this board must follow?
 2. Is a single combined carrier + avionics plate still the right architecture, or should it be split?
 3. Which Pixhawk 6X variant is on the aircraft (6X, 6X Pro, etc.) and which ports actually need breakouts versus direct cable access?
 4. Does the PCB need to carry payload power/data as well, or does the payload connect elsewhere?
