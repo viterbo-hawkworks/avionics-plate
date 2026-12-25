@@ -1,0 +1,16 @@
+# KiCad local/user files
+*-backups/
+*.kicad_prl
+*.kicad_pro-bak
+fp-info-cache
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sym-bak
+_autosave-*
+*.bak
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
