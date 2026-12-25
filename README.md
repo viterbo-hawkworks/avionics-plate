@@ -24,15 +24,15 @@ The KiCad PCB is separate and is not in that Fusion export.
 
 ## Starting point in `pixhawk-6x-reference`
 
-[`pixhawk-6x-reference/kicad`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad) now has Pixhawk 6X footprints, symbols, and three power/ground-only plain carriers: X1-only, full PAB, and one shaped as the Payload Standard Avionics Plate. All three appear in the [6X 3D viewer](https://viterbo-hawkworks.github.io/pixhawk-6x-reference/). They are reference assets, not hardware-validated baseboards and not the recovered board from this project.
+[`pixhawk-6x-reference/kicad`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad) now has Pixhawk 6X footprints, symbols, and four reference carriers: two plain 62 x 46 mm boards (X1-only and full PAB), a 4-layer **Avionics-Plate-shaped 6X FMU breakout carrier** (`pixhawk6x-avionics-plate`: GPS1, GPS2, TELEM1-3, UART4 & I2C, I2C, SPI, FMU Debug, FMU PWM OUT, RC IN, CAN1/2 with TJA1051T/3 transceivers, servo VDD input, buzzer driver), and a **CM5 Avionics Plate** planning reference for a Raspberry Pi Compute Module 5. All four appear in the [6X 3D viewer](https://viterbo-hawkworks.github.io/pixhawk-6x-reference/); with the KiCad Avionics-Plate carrier selected and the Payload Standard stack ticked, it replaces the recovered Avionics Plate on the sleeves. They are reference assets, not hardware-validated baseboards and not the recovered board from this project.
 
-Read [`docs/kicad.md`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/blob/main/docs/kicad.md) before using them. Pin-1 orientation is derived from bottom-view drawings; confirm it on a physical 6X before fabrication.
+Read [`docs/kicad.md`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/blob/main/docs/kicad.md) before using them. Pin-1 orientation is derived from bottom-view drawings; confirm it on a physical 6X before fabrication. Even the breakout carrier is incomplete (no IO MCU / MAIN PWM, power path or protection, current-limited 5 V switches, ID EEPROM, USB, Ethernet PHY, 3.3 V regulator or ESD protection), and the viewer's placement is illustrative.
 
 ## Current state
 
 - [x] Repo created for the project record (2026-12-25)
 - [x] Mechanical plates documented in `payload-standard`
-- [x] 6X KiCad library and plain reference carriers available in `pixhawk-6x-reference`
+- [x] 6X KiCad library and reference carriers available in `pixhawk-6x-reference` (incl. the Avionics-Plate-shaped 6X FMU breakout carrier and the CM5 Avionics Plate planning reference)
 - [ ] Original KiCad carrier project located and uploaded under `hardware/`
 - [ ] Project state assessed: completeness, KiCad version, ERC/DRC, BOM, fab outputs
 - [ ] Decision recorded: continue, redesign, or retire
