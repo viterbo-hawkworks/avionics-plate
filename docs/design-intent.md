@@ -1,6 +1,6 @@
 # Design Intent — KiCad Carrier PCB
 
-> **Note (2026-12-25):** The mechanical **Avionics Plate** and **Bottom Plate** from the same project are documented in [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) (spec, original Fusion 360 files, CadQuery model). The notes below describe the **KiCad carrier PCB**, whose design files have not been uploaded yet. Whether the KiCad board was meant to sit on top of, replace, or integrate with the mechanical plate is an open question.
+> **Note (2026-12-25):** The mechanical **Avionics Plate** and **Bottom Plate** from the same project are documented in [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) (spec, original Fusion 360 files, build123d model). The notes below describe the **KiCad carrier PCB**, whose design files have not been uploaded yet. Whether the KiCad board was meant to sit on top of, replace, or integrate with the mechanical plate is an open question.
 
 **Source note:** Based on input from Jon Fortney on 2026-12-25. No KiCad design files have been reviewed yet; everything technical below is either stated intent or an open question.
 

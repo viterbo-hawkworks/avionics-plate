@@ -6,7 +6,7 @@ This repository is the home for the **KiCad** avionics plate PCB that was starte
 
 ## Mechanical plates are in `payload-standard`
 
-The mechanical **Avionics Plate** and **Bottom Plate** from the same project are in the original Fusion 360 assembly *"Viterbo Payload Standard"*. Those plates, their dimensions, original `.step` / `.f3z` / `.zip` files, and the parametric CadQuery model are in **[`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard)**:
+The mechanical **Avionics Plate** and **Bottom Plate** from the same project are in the original Fusion 360 assembly *"Viterbo Payload Standard"*. Those plates, their dimensions, original `.step` / `.f3z` / `.zip` files, and the parametric build123d model are in **[`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard)**:
 
 - [Payload Standard (spec)](https://github.com/viterbo-hawkworks/payload-standard/blob/main/standard.md)
 - [Original Fusion 360 export](https://github.com/viterbo-hawkworks/payload-standard/tree/main/source/fusion-export-2026-12-25)
