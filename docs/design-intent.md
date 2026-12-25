@@ -10,6 +10,7 @@
 - It was intended to act as **both the Pixhawk 6X carrier and the avionics plate** for the third-year HW-6XX aircraft (HW-610 / HW-620 / HW-630).
 - The work was started and **never finished**.
 - It belongs to the same third-year project as the `payload-standard` (the Payload Standard, which includes the Avionics Plate) and the move of the aircraft to the Pixhawk 6X.
+- As of 2026-12-25, reusable **Pixhawk 6X KiCad footprints, symbols and two power-only reference plain carriers** are available in [`pixhawk-6x-reference/kicad`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad) (guide: [`docs/kicad.md`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/blob/main/docs/kicad.md)). They are reference assets only — not hardware-validated, not complete baseboards, and not a recovered version of this project's board.
 
 ## What is not yet known
 

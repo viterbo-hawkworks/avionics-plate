@@ -27,10 +27,21 @@ A single custom PCB designed in **KiCad** intended to act as **both**:
 
 The build reached some point before completion and was left unfinished. How far it got is **TBC** until the project files are uploaded and reviewed. See [`docs/design-intent.md`](docs/design-intent.md).
 
+## KiCad starting point: the 6X library in `pixhawk-6x-reference`
+
+Reusable Pixhawk 6X interface assets now live in [`pixhawk-6x-reference/kicad`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad) so this project (and any other carrier) does not have to redraw them:
+
+- **Footprint library `Pixhawk6X.pretty`** — carrier-side Hirose DF40HC(3.0) land patterns for **X1** (100-pin) and **X2** (50-pin); the full-PAB composite **`Pixhawk6X_Carrier_Module`** (X1 + X2 pads, four grounded M2 holes, 36 × 29 mm module PCB outline, 38.8 × 31.8 mm case envelope); an X1-only variant; and a grounded-hole footprint. All in carrier top view: microSD left, X1 right at +10.90 mm, X2 left at −15.00 mm, pin 1 bottom-right.
+- **Symbol library `Pixhawk6X.kicad_sym`** — the same X1/X2 connectors and composite module symbols with the DS-010 signal names as pin names.
+- **Two power-only reference plain carriers** — [`pixhawk6x-plain-x1`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad/carriers/pixhawk6x-plain-x1) and [`pixhawk6x-plain-pab`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad/carriers/pixhawk6x-plain-pab): 62 × 46 mm, 2-layer, +5 V and GND routed, ERC/DRC-clean in KiCad 8.0.4. They are placement/power-hookup starting points, **not** complete PAB baseboards.
+
+How to add the libraries to a project, the orientation contract, what the plain carriers leave out and the validation record are in [`pixhawk-6x-reference/docs/kicad.md`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/blob/main/docs/kicad.md). These assets are **not hardware-validated** (pin-1 orientation is derived by mirroring the DS-010/DS-012 bottom view): confirm against a physical 6X before fabrication. Also note the Payload Standard Avionics Plate's Ø6 access holes at (±12.2, ±15.7) mm are the 6X hole pattern **rotated 90°**, so a carrier that lines up with them must place the module footprint rotated relative to the plate frame.
+
 ## Current state
 
 - [x] Repository created to hold the project record (2026-12-25)
 - [x] Mechanical plates available (documented in `payload-standard`; CAD in `payload-standard/cad/`)
+- [x] 6X KiCad footprint/symbol library and power-only reference plain carriers available in [`pixhawk-6x-reference/kicad`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/tree/main/kicad) (reference only, not hardware-validated)
 - [ ] KiCad carrier PCB project located/uploaded
 - [ ] Files uploaded under `hardware/`
 - [ ] Project state assessed (what is complete, what is unfinished, KiCad version)
@@ -55,7 +66,7 @@ If you have the KiCad files, screenshots, notes, or worked on this board, please
 ## Related repositories
 
 - [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) — Payload Standard; spec, original Fusion 360 files, Python CAD, STEP/STL exports
-- [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) — Pixhawk 6X / Pixhawk Autopilot Bus (PAB) interface reference for the carrier design: pinouts, mechanical placement, baseboard blocks
+- [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) — Pixhawk 6X / Pixhawk Autopilot Bus (PAB) interface reference for the carrier design: pinouts, mechanical placement, baseboard blocks, and the reusable [KiCad footprints/symbols and reference plain carriers](https://github.com/viterbo-hawkworks/pixhawk-6x-reference/blob/main/docs/kicad.md)
 - [`hw-61x`](https://github.com/viterbo-hawkworks/hw-61x), [`hw-62x`](https://github.com/viterbo-hawkworks/hw-62x), [`hw-63x`](https://github.com/viterbo-hawkworks/hw-63x) — class repos for the HW-610, HW-620 and HW-630 target aircraft
 - [HAWK WORKS Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) — program context
 
