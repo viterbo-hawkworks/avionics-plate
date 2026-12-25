@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/brand/banner.png" alt="Avionics Plate — HAWK WORKS Pixhawk 6X carrier PCB" width="100%">
+</div>
+
 # Avionics Plate — Pixhawk 6X Carrier PCB (KiCad)
 
 **Status: started, unfinished; KiCad design files not yet uploaded.**
@@ -53,4 +57,17 @@ If you have the KiCad files, screenshots, notes, or worked on this board, please
 - [`payload-standard`](https://github.com/viterbo-hawkworks/payload-standard) — Payload Standard; spec, original Fusion 360 files, Python CAD, STEP/STL exports
 - [`pixhawk-6x-reference`](https://github.com/viterbo-hawkworks/pixhawk-6x-reference) — Pixhawk 6X / Pixhawk Autopilot Bus (PAB) interface reference for the carrier design: pinouts, mechanical placement, baseboard blocks
 - [`hw-610`](https://github.com/viterbo-hawkworks/hw-610), [`hw-620`](https://github.com/viterbo-hawkworks/hw-620), [`hw-630`](https://github.com/viterbo-hawkworks/hw-630) — target aircraft
-- [HawkWorks Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) — program context
+- [HAWK WORKS Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) — program context
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/viterbo-university-logo-white.png">
+    <img src="assets/brand/viterbo-university-logo.png" width="140" alt="Viterbo University">
+  </picture>
+</p>
+<p align="center">
+  <sub><strong>HAWK WORKS</strong> · Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success<br>
+  Viterbo University · La Crosse, Wisconsin · <a href="https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works">Program page</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook">Handbook</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/brand.md">Brand guide</a></sub>
+</p>
